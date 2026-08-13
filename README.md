@@ -1,3 +1,5 @@
+
+
 # Blockstack starter with React and Redux Bundler
 
 ![Built on Blockstack](https://img.shields.io/badge/Built%20on-Blockstack-643B6A.svg)
@@ -18,7 +20,7 @@ Running `yarn && yarn dev` will install dependencies and spin up the development
 
 #### Production
 
-Running `yarn build` will bundle the application for use in production.
+Running `yarn build` will bundle the application for use in production. To preview the production build locally, run `yarn start`.
 
 #### Deployment
 
